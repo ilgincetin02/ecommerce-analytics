@@ -1,0 +1,15 @@
+# Ham veri — büyük ve Kaggle'dan indirilebilir, repoya eklenmez
+data/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Docker
+pgdata/
+
+.env
+.DS_Store
